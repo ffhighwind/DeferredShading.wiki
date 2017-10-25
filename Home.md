@@ -24,10 +24,12 @@ http://openil.sourceforge.net/
 https://github.com/nothings/stb
 
 ## Resources
-* **LearnOpenGL**  
+* **LearnOpenGL (Deferred Shading)**  
 https://learnopengl.com/#!Advanced-Lighting/Deferred-Shading  
 https://github.com/JoeyDeVries/LearnOpenGL/tree/master/src/5.advanced_lighting/8.2.deferred_shading_volumes
+* **LearnOpenGL (Model/Mesh Loader)**  
+https://github.com/JoeyDeVries/LearnOpenGL/tree/master/includes/learnopengl
+* **OGL dev (Bump Mapping)**  
+http://ogldev.atspace.co.uk/www/tutorial26/tutorial26.html
 * **Sponza Atrium Model**  
 http://www.crytek.com/cryengine/cryengine3/downloads
-* **OGL dev**  
-http://ogldev.atspace.co.uk/www/tutorial26/tutorial26.html
