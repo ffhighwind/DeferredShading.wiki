@@ -20,7 +20,7 @@ https://www.libsdl.org/
 http://assimp.sourceforge.net/
 * **DevIL**  
 http://openil.sourceforge.net/
-* **STB Image**
+* **STB Image**  
 https://github.com/nothings/stb
 
 ## Resources
