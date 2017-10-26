@@ -22,7 +22,7 @@
 ![Depth](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_depth.jpg)
 
 ## Dependencies
-The .dll and .lib files for this project are listed below. You may need to compile them yourself on certain systems.
+The .dll and .lib files for this project are listed below. You may need to compile them.
 * **GLEW**  
 http://glew.sourceforge.net/
 * **GLM**  
