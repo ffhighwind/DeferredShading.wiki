@@ -12,8 +12,8 @@
 
 ## Results
 
-[Paper](https://docs.google.com/document/d/18frsMrYouWube84lexzbu4mN1PhaJ-JPsBGvycG7vc4)
-[Video Demonstration](https://github.com/ffhighwind/DeferredShading/blob/master/video%20demonstration.mp4)
+[Paper](https://docs.google.com/document/d/18frsMrYouWube84lexzbu4mN1PhaJ-JPsBGvycG7vc4)  
+[Video Demonstration](https://github.com/ffhighwind/DeferredShading/blob/master/video%20demonstration.mp4)  
 
 ![Final Image](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_final.jpg)
 ![Albedo](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_albedo.jpg)
