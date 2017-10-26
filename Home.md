@@ -10,6 +10,17 @@
 **Print Camera:** O  
 **Save Images:** P  
 
+## Results
+
+[https://github.com/ffhighwind/DeferredShading/blob/master/video%20demonstration.mp4](Video)
+
+![Final Image](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_final.jpg)
+![Albedo](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_albedo.jpg)
+![Specular](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_specular.jpg)
+![Normals](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_normal.jpg)
+![Position](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_position.jpg)
+![Depth](https://raw.githubusercontent.com/ffhighwind/DeferredShading/master/attachment_depth.jpg)
+
 ## Dependencies
 The .dll and .lib files for this project are listed below. You may need to compile them yourself on certain systems.
 * **GLEW**  
