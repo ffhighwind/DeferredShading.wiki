@@ -9,6 +9,8 @@
 **Light Rotation:** R  
 **Print Camera:** O  
 **Save Images:** P  
+**Randomize Lights:** L  
+**Quit:** ESC  
 
 ## Results
 
